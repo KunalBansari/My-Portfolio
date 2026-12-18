@@ -19,8 +19,10 @@
 .project-feature-section{
   /* display: flex;
   justify-content: center; */
+  width: 100%;
   font-size: 12px;
   text-align: center;
+  padding-bottom: 50px;
   /* font-size: 18px; */
 }
 
@@ -41,6 +43,7 @@
   /* background-color: green; */
   justify-content: center;
   column-gap: 50px;
+
 }
 
 .project-card {
@@ -66,10 +69,29 @@
   width: 28%;
 }
 
-@media (max-width: 768px) {
- 
+
+@media (max-width: 972px) {
+.project-card-hidden{
+  display: none;
+}
+.desktop-break {
+    display: none;
+  }
+
+.project-feature-section{
+  width:80%;
 }
 
-@media (max-width: 630px) {
+.explore{
+  width: 46%;
+}
+}
 
+@media (max-width: 672px) {
+  .project-card-hidden-2{
+    display: none;
+  }
+  .explore{
+    width: 76%;
+  }
 }

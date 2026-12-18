@@ -49,7 +49,7 @@ function dragDrop(){
     isDragging = 1;
     startX = event.clientX;
     circle.style.transition = 'none';
-    hideArrow.classList.add("hidden");
+    // hideArrow.classList.add("hidden");
     
   });
   
@@ -65,7 +65,7 @@ function dragDrop(){
     if(diffX > 300 || diffX < 0){
       isDragging = 0;
       diffX = 0;
-      hideArrow.classList.remove("hidden");
+      // hideArrow.classList.remove("hidden");
       
     }
     if(diffX>= 150){
@@ -81,7 +81,7 @@ function dragDrop(){
     
     circle.style.transition = 'transform 0.9s ease';
     circle.style.transform = 'translateX(0px)';
-    hideArrow.classList.remove("hidden");
+    // hideArrow.classList.remove("hidden");
     // fadeMain.classList.add("fades-out");
     
     

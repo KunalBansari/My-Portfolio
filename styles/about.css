@@ -1,11 +1,12 @@
 .about{
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 }
 
 .about-container{
-  max-width:80%;
+  max-width:90%;
   /* margin:auto; */
   display:flex;
   justify-content:center;
@@ -51,7 +52,7 @@
 }
 
 .impact-line{
-  font-size: 36px;
+  font-size: clamp(30px, 2vw, 36px);
   font-weight:600;
   background: linear-gradient(to top left,rgb(230, 111, 192), rgb(113, 117, 235));
   color: transparent;
@@ -63,7 +64,7 @@
 
 .about-description{
   color:rgb(199, 204, 235);
-  font-size: 16px;
+  font-size: clamp(12px, 1.5vw, 16px);
   line-height:1.8;
   margin: 0;
 }
@@ -79,5 +80,91 @@
 }
 
 .download-btn{
-  max-width: 30%;
+  max-width: 40%;
+}
+
+/* .about-image-res-hidden{
+  display: none;
+} */
+
+@media(max-width: 972px) {
+  .download-btn{
+    max-width: 60%;
+    
+  }
+  .download-btn button{
+    font-size: 16px;
+  }
+}
+
+@media(max-width: 768px) {
+
+  .about {
+    width: 100%;
+    padding: 70px 0;
+    /* box-sizing: border-box; */
+  }
+
+  .about-container {
+    width: 90%;
+    /* max-width: none; */
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  /* Profile image */
+  .about-image {
+    flex: none;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .about-image img {
+    width: clamp(100px, 55vw, 150px);
+    max-width: 100%;
+  }
+
+  /* About content */
+  .about-content {
+    flex: none;
+    width: 100%;
+    max-width: none;
+    align-items: flex-start;
+  }
+
+  .section-title {
+    font-size: 15px;
+    line-height: 2;
+  }
+
+  .impact-line {
+    font-size: clamp(26px, 7vw, 34px);
+    line-height: 1.2;
+  }
+
+  .about-description {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .signature {
+    font-size: 28px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+  }
+
+  .download-btn {
+    width: min(65%, 240px);
+    max-width: none;
+    height: 54px;
+  }
+
+  .download-btn button {
+    height: 50px;
+    font-size: 16px;
+  }
+
 }

@@ -157,7 +157,7 @@
   }
 
   .download-btn {
-    width: min(65%, 240px);
+    width: 150px;
     max-width: none;
     height: 54px;
   }

@@ -168,7 +168,7 @@
 @media(max-width: 677px){
 
 .skills-card {
-  min-width: clamp(370px, 67vw, 450px);
+  min-width: clamp(350px, 70vw, 410px);
   display: flex;
   flex-direction: column;
   justify-content: center;

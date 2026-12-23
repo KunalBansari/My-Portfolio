@@ -95,7 +95,7 @@ section{
   rgb(202, 74, 155));
   
   background-clip: text;
-  font-size: clamp(34px,4vw,36px);
+  font-size: clamp(32px,3.5vw,36px);
   font-weight: 600;
   line-height: 50px;
   padding-bottom: 30px;
@@ -141,7 +141,7 @@ section{
 .circle-div-text{
   position: absolute;
   padding: 0;
-  transform: translate(500px, 310px);
+  transform: translate(300px, 350px);
   font-size: 18px;
   user-select: none;
 }
@@ -149,7 +149,7 @@ section{
 .two{
   /* padding-left: 50px; */
   width:200px;
-  transform: translate(430px, 350px);
+  transform: translate(230px, 400px);
   text-align: right;
   font-size: 16px;
 }
@@ -157,7 +157,8 @@ section{
 .circle-div-icon{
   position: absolute;
   user-select: none;
-  transform: translate(400px, 100px);
+  transform: translate(300px, 100px);
+  z-index: 1;
 }
 
 .circle-div-icon img{
@@ -166,11 +167,11 @@ section{
   
 .circle{
   box-shadow: 0 0 100px rgba(220, 96, 175, 0.7);
-  width: 350px;
-  height: 350px;
+  width: clamp(320px, 30vw, 350px);
+  height: clamp(320px, 30vw,350px);
   border-radius: 400px;
   background: linear-gradient(to top left,rgb(8, 8, 237), rgb(202, 74, 155), rgb(255, 234, 0));
-
+  z-index: 2;
 }
 
 .fades-out{
@@ -338,11 +339,30 @@ section{
   display: none;
 }
 
-@media(max-width: 1024px){
+.circle-div-978{
+  display: none;
+}
+
+.hero-image{
+  display: none;
+}
+@media(max-width: 978px){
+  
   .circle-div-hidden{
     display: none;
   }
 
+  .hero-inner-section{
+    column-gap: 50px;
+  }
+
+  .hero-intro-section{
+    flex: 0.9;
+  }
+  
+  .circle-div-978{
+    display: inline;
+  }
   .my-work {
     width: min(25%, 200px);
     height: 52px;
@@ -354,7 +374,7 @@ section{
   }
 }
 
- @media (max-width: 768px) {
+ @media (max-width: 854px) {
 
   .hero-inner-section {
     width: 90%;
@@ -398,6 +418,40 @@ section{
   .btn button {
     height: 48px;
     font-size: 16px;
+  }
+
+  .circle-div-978{
+    display: none;
+  }
+
+    .hero-image {
+      display: block;
+    position: absolute;
+    right: 5%;
+    width: 44%;
+    height: 320px;
+    z-index: 0;
+    overflow: hidden;
+    opacity: 0.65;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+    /* object-fit: cover; */
+    filter: blur(3px);
+
+    -webkit-mask-image: linear-gradient(
+      to left,
+      black 50%,
+      transparent 100%
+    );
+
+    mask-image: linear-gradient(
+      to left,
+      rgb(10, 8, 8) -100%,
+      transparent 90%
+    );
   }
 
 }

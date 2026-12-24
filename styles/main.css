@@ -26,12 +26,6 @@ section{
   background-color: rgb(17, 17, 17);
 }
 
-@media(max-width: 480px){
-  section{
-    min-height: auto;
-  }
-}
-
 .section-title{
   font-size:20px;
   font-weight: 600;
@@ -577,5 +571,38 @@ section{
   .hero-stats-numbers{ 
     text-align: center;
     color: rgb(0, 120, 230);
+  }
+}
+
+@media(max-width: 480px){
+
+  section{
+    padding-top: 50px;
+    min-height: 50%;
+  }
+  .hero{
+    padding: 0;
+    margin-top : 20px;
+  }
+  .contact{
+    margin-bottom: 20px;
+  }
+
+    .btn {
+    width: 55%;
+    max-width: 200px;
+    min-width: 140px;
+    height: 48px;
+    padding: 2px;
+    box-sizing: border-box;
+  }
+
+  .btn button {
+    width: 100%;
+    height: 44px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
   }
 }

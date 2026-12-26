@@ -54,9 +54,6 @@ section{
 .hero-inner-section{
   width: 90%;
   display: flex;
-  /* column-gap: 50px; */
-  /* justify-content: center;
-  align-items: center; */
 
 
 }
@@ -347,6 +344,15 @@ section{
   display: none;
 }
 @media(max-width: 978px){
+
+  section {
+    margin-top: 50px;
+    min-height: 50%;
+}
+
+  .hero{
+    margin-top: 100px;
+  }
   
   .circle-div-hidden{
     display: none;
@@ -471,6 +477,16 @@ section{
   margin-bottom: 40px;
   }
 
+  .hero-intro-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-intro-impact-line{
+    width: 85%;
+  }
+
   .hero-desc-section{
     order: 1;
     row-gap: 10px;
@@ -577,13 +593,9 @@ section{
 @media(max-width: 480px){
 
   section{
-    padding-top: 50px;
-    min-height: 50%;
+    min-height: 40%;
   }
-  .hero{
-    padding: 0;
-    margin-top : 20px;
-  }
+  
   .contact{
     margin-bottom: 20px;
   }
